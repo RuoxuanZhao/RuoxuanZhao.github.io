@@ -14,7 +14,7 @@ My research interests mainly focus on the mechanism of bacterial evolution, anti
  
 News
 ------
-- [July 2026] Attend the ICML 2026 conference in Seoul.
+- [July 2026] Attended the ICML 2026 conference in Seoul.
 - [March 2026] Resaerch paper "[The effect of hyper-induced SOS resposne on evolution in <i>Escherichia coli</i>](https://pmc.ncbi.nlm.nih.gov/articles/PMC13081320/)" accepted by <i>BMC Microbiology</i>.
 - [January 2026] Joined Chengdu Medical College.
 - [May 2025] Successfully defended my PhD thesis. 🎉🎉
